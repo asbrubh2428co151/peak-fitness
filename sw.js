@@ -1,5 +1,5 @@
 const CACHE="peak-fitness-v4";
-const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icons/icon.svg","./assets/gym.jpg","./assets/strength.jpg","./assets/cardio.jpg","./assets/mobility.jpg"];
+const ASSETS=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./icon.svg","./gym.jpg","./strength.jpg","./cardio.jpg","./mobility.jpg"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
 self.addEventListener("fetch",(event)=>{

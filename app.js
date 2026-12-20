@@ -38,7 +38,7 @@ const workoutPlans = {
     title: "Full body strength",
     category: "Strength",
     duration: "45 min",
-    image: "assets/strength.jpg",
+    image: "strength.jpg",
     exercises: [
       ["Bodyweight squats", "Stand with feet shoulder-width apart. Sit your hips back, then stand tall.", 30],
       ["Incline push-ups", "Place hands on a stable bench or wall. Lower your chest and press away.", 30],
@@ -50,7 +50,7 @@ const workoutPlans = {
     title: "HIIT conditioning",
     category: "Cardio",
     duration: "32 min",
-    image: "assets/cardio.jpg",
+    image: "cardio.jpg",
     exercises: [
       ["March in place", "Move at a brisk, comfortable pace and swing your arms.", 30],
       ["Step jacks", "Step one foot out at a time while reaching your arms overhead.", 30],
@@ -62,7 +62,7 @@ const workoutPlans = {
     title: "Reset & recover",
     category: "Mobility",
     duration: "20 min",
-    image: "assets/mobility.jpg",
+    image: "mobility.jpg",
     exercises: [
       ["Cat-cow stretch", "On hands and knees, gently round and extend your back with your breath.", 30],
       ["Hip flexor stretch", "Take a comfortable split stance and gently shift your hips forward.", 30],
@@ -92,7 +92,7 @@ function todayView() {
           <p class="hero-description">Build strength, one session at a time.</p>
           <button class="primary-button" data-start="strength">Start workout&nbsp; →</button>
         </div>
-        <div class="hero-art"><img src="assets/gym.jpg" alt="Bright modern gym with strength training equipment"></div>
+        <div class="hero-art"><img src="gym.jpg" alt="Bright modern gym with strength training equipment"></div>
       </article>
       <div class="metrics">
         <button class="card metric metric-action" data-action="steps"><span class="metric-label">Steps · tap to log</span><span class="metric-value">${state.steps.toLocaleString()} <small>/10k</small></span></button>
